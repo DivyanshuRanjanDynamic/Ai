@@ -1,0 +1,1 @@
+body { font-family: Arial, sans-serif; } .todo-container { width: 300px; margin: 40px auto; } #todo-list { list-style: none; padding: 0; margin: 0; } #todo-list li { padding: 10px; border-bottom: 1px solid #ccc; } #todo-list li:last-child { border-bottom: none; } #todo-list li.completed { text-decoration: line-through; }
